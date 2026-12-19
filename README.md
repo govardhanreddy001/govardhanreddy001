@@ -1,96 +1,84 @@
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:0891B2&height=220&section=header&text=Govardhan%20Reddy&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Code%20%7C%20Learn%20%7C%20Build&descAlignY=60" alt="Govardhan Reddy" />
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer+%7C+Aspiring;Computer+Science+Graduate;Building+AI-Powered+Applications;Turning+Ideas+Into+Code;Always+Learning.+Always+Building.)](https://git.io/typing-svg)
-
-[![GitHub](https://img.shields.io/badge/GitHub-govardhanreddy001-181717?style=for-the-badge&logo=github)](https://github.com/govardhanreddy001)
-![Profile views](https://komarev.com/ghpvc/?username=govardhanreddy001&style=for-the-badge&color=0891b2)
-
+  <img src="assets/hero.svg" width="100%" alt="Challa Govardhan Reddy — developer portfolio" />
+  <br/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1300&color=818CF8&center=true&vCenter=true&width=650&lines=Engineering+ideas+into+working+software;Java+%7C+SQL+%7C+Full+Stack+Development;Learning+continuously.+Building+purposefully." alt="Animated developer introduction" />
+  <br/>
+  <a href="https://github.com/govardhanreddy001?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_PROJECTS-312e81?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects" /></a>
+  <img src="https://img.shields.io/badge/OPEN_TO_WORK-0e7490?style=for-the-badge" alt="Open to work" />
+  <br/><br/>
+  <a href="#01--profile">Profile</a> · <a href="#02--engineering-toolkit">Toolkit</a> · <a href="#03--selected-work">Projects</a> · <a href="#04--development-log">Activity</a>
 </div>
 
-## 01 / About me
+## 01 / Profile
 
-I'm a Computer Science and Engineering graduate from Parul University, passionate about software development, databases and AI-powered applications. I enjoy solving problems, exploring new technologies and building practical applications.
+<table><tr><td width="62%" valign="top">
+<h3>Building software with purpose.</h3>
+I am a Computer Science and Engineering graduate from Parul University, focused on Java full stack development, relational databases and practical AI applications. I enjoy translating ideas into working systems and strengthening my fundamentals through hands-on development.
+<br/><br/>
+<b>Currently:</b> Developing my backend engineering skills through Java, JDBC, Servlets, SQL and data structures.
+</td><td width="38%" valign="top">
+<h3>Developer snapshot</h3>
+<pre>ROLE     CS Graduate
+FOCUS    Java / Backend
+LOCATION India
+STATUS   Open to work</pre>
+<b>Interests</b><br/>Software engineering · AI · Developer automation
+</td></tr></table>
 
-```java
-public class Developer {
-    String name = "Challa Govardhan Reddy";
-    String focus = "Java Full Stack Development";
-    String[] skills = {"Java", "SQL", "JavaScript", "OOP"};
-    String[] learning = {"DSA", "Servlets", "Backend Development", "CI/CD"};
-    String goal = "Build reliable software that solves real problems";
-    boolean openToWork = true;
-}
-```
+## 02 / Engineering toolkit
 
-## 02 / Technology stack
+| Layer | Technologies |
+| :--- | :--- |
+| Core languages | <img src="https://skillicons.dev/icons?i=java,python,js" alt="Java, Python, JavaScript" /> |
+| Web development | <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,nextjs,nodejs,express" alt="Web technologies" /> |
+| Data & persistence | <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,supabase" alt="Databases" /> |
+| Engineering workflow | <img src="https://skillicons.dev/icons?i=git,github,idea,vscode,postman,maven,vercel" alt="Developer tools" /> |
+
+**Core concepts:** Object-oriented programming · Collections · JDBC · SQL joins · REST APIs · Authentication · Version control
+
+## 03 / Selected work
+
+<table><tr><td width="50%" valign="top">
+<img src="assets/aicruite.svg" width="100%" alt="AICRUITE project banner" />
+<h3>AICRUITE</h3><b>AI-powered recruitment platform</b><br/><br/>Voice interviews, structured questions, candidate feedback and recruiter analytics.<br/><br/><code>Next.js</code> <code>Supabase</code> <code>VAPI</code>
+</td><td width="50%" valign="top">
+<img src="assets/chat.svg" width="100%" alt="Real-time chat project banner" />
+<h3>Real-Time Chat</h3><b>Full stack messaging application</b><br/><br/>Authentication, live messaging, online presence and image sharing.<br/><br/><code>React</code> <code>Node.js</code> <code>Socket.io</code><br/><br/><a href="https://github.com/govardhanreddy001/Fullstack-chat-app">View repository ↗</a>
+</td></tr><tr><td valign="top">
+<img src="assets/stock.svg" width="100%" alt="Inventory project banner" />
+<h3>Small Shop Stock Management</h3><b>Java inventory management system</b><br/><br/>Role-based menus, stock movements, validation and low-stock alerts.<br/><br/><code>Java</code> <code>OOP</code> <code>File I/O</code>
+</td><td valign="top">
+<img src="assets/recipe.svg" width="100%" alt="Recipe AI project banner" />
+<h3>Recipe AI</h3><b>Generative AI application</b><br/><br/>Recipe generation using AI inference and a React interface.<br/><br/><code>React</code> <code>Hugging Face</code><br/><br/><a href="https://github.com/govardhanreddy001/Recipe-ai">View repository ↗</a>
+</td></tr></table>
+
+## 04 / Development log
 
 <div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=java,python,js,html,css" alt="Languages" />
-
-**Frontend & Backend**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,bootstrap,tailwind" alt="Frameworks" />
-
-**Databases & Developer Tools**
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,supabase,git,github" alt="Databases and version control" />
-
-<img src="https://skillicons.dev/icons?i=idea,vscode,postman,maven,vercel" alt="Developer tools" />
-
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=govardhanreddy001&bg_color=0d1117&color=a5b4fc&line=818cf8&point=38bdf8&area=true&hide_border=true" alt="GitHub contribution activity" />
+<img width="80%" src="https://streak-stats.demolab.com?user=govardhanreddy001&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 </div>
 
-## 03 / Featured projects
-
-| Project | Description | Technologies |
-| :--- | :--- | :--- |
-| **AICRUITE** | AI-powered voice interviews, candidate feedback and recruiter analytics | Next.js, Supabase, VAPI |
-| [**Real-Time Chat App**](https://github.com/govardhanreddy001/Fullstack-chat-app) | Real-time messaging, authentication and online presence | MERN, Socket.io |
-| [**Recipe AI**](https://github.com/govardhanreddy001/Recipe-ai) | AI-powered recipe generation | React, Hugging Face |
-| **Small Shop Stock Management** | Inventory management, stock tracking and low-stock alerts | Java, OOP, Collections, File I/O |
-
-## 04 / Currently exploring
-
-- Java full stack development, JDBC and Servlets
-- Data structures, algorithms and problem solving
-- REST APIs and relational database design
-- AI-assisted development, GitHub CLI and CI/CD workflows
-
-## 05 / GitHub analytics
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=govardhanreddy001&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=govardhanreddy001&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-<img width="75%" src="https://streak-stats.demolab.com?user=govardhanreddy001&theme=tokyonight&hide_border=true" alt="Contribution streak" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=govardhanreddy001&theme=tokyo-night&hide_border=true" alt="Activity graph" />
-
-</div>
-
-## 06 / Contribution snake
-
-<!-- Enable the included GitHub Actions workflow before displaying this section. -->
+<!-- OPTIONAL: After the snake workflow succeeds, remove this comment wrapper to display the animation.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/govardhanreddy001/govardhanreddy001/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/govardhanreddy001/govardhanreddy001/output/github-contribution-grid-snake.svg" />
-  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/govardhanreddy001/govardhanreddy001/output/github-contribution-grid-snake.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/govardhanreddy001/govardhanreddy001/output/github-contribution-grid-snake.svg" alt="Animated contribution snake" />
 </picture>
+-->
 
-## 07 / Connect with me
+## 05 / Beyond the code
+
+| Current focus | Next milestone |
+| :--- | :--- |
+| Java & problem solving | Strengthen DSA and core Java |
+| Backend engineering | Build database-driven web applications |
+| Developer workflows | Practice Git branching, CI/CD and AI-assisted development |
 
 <div align="center">
-
-[![GitHub](https://img.shields.io/badge/Explore_my_repositories-181717?style=for-the-badge&logo=github)](https://github.com/govardhanreddy001?tab=repositories)
-![Open to work](https://img.shields.io/badge/Open_to_Work-Software_Development-0891B2?style=for-the-badge)
-
-**Learn consistently. Build purposefully. Improve continuously.**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:0891B2&height=120&section=footer" alt="Footer" />
-
+<br/>
+<b>Good software starts with curiosity and improves through iteration.</b>
+<br/><br/>
+<a href="https://github.com/govardhanreddy001?tab=repositories">Explore my work ↗</a>
+<br/><br/>
+<img src="assets/footer.svg" width="100%" alt="End of portfolio — keep building" />
 </div>
