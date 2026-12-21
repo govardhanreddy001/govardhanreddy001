@@ -18,7 +18,7 @@
 
 ## About Me
 
-I'm **Challa Govardhan Reddy**, a B.Tech Computer Science graduate from Parul University (2026), interested in building reliable software using Java, SQL and modern web technologies. My academic and personal projects span AI-assisted recruitment, real-time communication and inventory management.
+I'm **Challa Govardhan Reddy**, a B.Tech Computer Science graduate,interested in building reliable software using Java, SQL and modern web technologies. My academic and personal projects span AI-assisted recruitment, real-time communication and inventory management.
 
 | Education | Engineering focus | Opportunities |
 | :--- | :--- | :--- |
