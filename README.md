@@ -1,4 +1,4 @@
-![Challa Govardhan Reddy | Java Full Stack Developer](assets/terminal.svg)
+![Challa Govardhan Reddy | Java Full Stack Developer](assets/skyline.gif)
 
 I’m Govardhan, a Computer Science graduate from Parul University. I build web apps with TypeScript and work with Java and SQL. When I’m learning something new, I turn my notes into examples other developers can run.
 
@@ -7,29 +7,29 @@ I’m Govardhan, a Computer Science graduate from Parul University. I build web 
 
 ## Tech stack
 
-![Web – TypeScript, JavaScript, React, Next.js, HTML, CSS, Tailwind. Server – Java, Python, Node.js, Express, MySQL, PostgreSQL, Supabase. Tools – Git, GitHub, IntelliJ, VS Code, Postman, Maven, npm.](assets/stack.svg)
+![Web – TypeScript, JavaScript, React, Next.js, HTML, CSS, Tailwind. Server – Java, Python, Node.js, Express, MySQL, PostgreSQL, Supabase. Tools – Git, GitHub, IntelliJ, VS Code, Postman, Maven, npm.](assets/tools.gif)
 
-## Three ways into my code
+## Featured projects
 
-### 01  /  Share a file with six digits
+### 01  /  NoteDrop
 
-[**NoteDrop**](https://github.com/govardhanreddy001/NoteDrop)  ·  `TypeScript` `Next.js` `Supabase`
+[Source code](https://github.com/govardhanreddy001/NoteDrop)  ·  `TypeScript` `Next.js` `Supabase`
 
 I wanted to move notes and files between devices without signing in. NoteDrop lets you share a code, add more files later, and decide whether recipients can edit, upload, or download.
 
 [Try NoteDrop](https://notedrop-six.vercel.app) · [Explore the data model](https://github.com/govardhanreddy001/NoteDrop/blob/main/lib/model.ts) · [Read the browser tests](https://github.com/govardhanreddy001/NoteDrop/blob/main/tests/browser.mjs)
 
-### 02  /  Follow a stock update through Java
+### 02  /  Small Shop Stock Management
 
-[**Small Shop Stock Management**](https://github.com/govardhanreddy001/SmallShopStockManagement)  ·  `Java 21` `Maven` `Collections`
+[Source code](https://github.com/govardhanreddy001/SmallShopStockManagement)  ·  `Java 21` `Maven` `Collections`
 
 This console app tracks what comes in, what goes out, and what needs restocking. I used a `HashSet` to catch duplicate product codes and file storage so a shop can run it without a database.
 
 [Start with InventoryService.java](https://github.com/govardhanreddy001/SmallShopStockManagement/blob/main/SmallShopStockManagement/src/main/java/InventoryService.java) · [See how records are saved](https://github.com/govardhanreddy001/SmallShopStockManagement/blob/main/SmallShopStockManagement/src/main/java/FileManager.java)
 
-### 03  /  Learn from my notebook
+### 03  /  Java & AI Reference Hub
 
-[**Java & AI Reference Hub**](https://github.com/govardhanreddy001/JFS-60-notes)  ·  `Java` `MySQL` `Hibernate` `Spring`
+[Source code](https://github.com/govardhanreddy001/JFS-60-notes)  ·  `Java` `MySQL` `Hibernate` `Spring`
 
 I turned my classroom notes into a searchable, offline-friendly study site. Pick a topic, walk through a code example, then test yourself with an interview question. The site remembers your progress locally.
 
