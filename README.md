@@ -46,7 +46,7 @@ I’m a Computer Science graduate,open to entry-level roles and relocation.
 <h3><a href="https://github.com/govardhanreddy001/JFS-60-notes">Java &amp; AI Reference Hub</a></h3>
 <p>Search classroom notes, study code examples, and practice interview questions offline.</p>
 <p><code>Java</code> <code>MySQL</code> <code>Spring</code></p>
-<p><a href="https://core-java-reference-hub.vercel.app"><strong>Browse the guides →</strong></a> · <a href="https://github.com/govardhanreddy001/JFS-60-notes">Source code</a></p>
+<p><a href="https://jfs60notess.vercel.app/"><strong>Browse the guides →</strong></a> · <a href="https://github.com/govardhanreddy001/JFS-60-notes">Source code</a></p>
 </td>
 </tr>
 </table>
