@@ -2,9 +2,9 @@
 
 # Challa Govardhan Reddy
 
-**Java Full Stack Developer** · [LinkedIn](https://www.linkedin.com/in/govardhan-reddy-challa-a788b925b/) · [Email via Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=govardhanreddy1527%40gmail.com) · [govardhanreddy1527@gmail.com](mailto:govardhanreddy1527@gmail.com)
+**Java Full Stack Developer** · [LinkedIn](https://www.linkedin.com/in/govardhan-reddy-challa-a788b925b/) · [Email](https://mail.google.com/mail/?view=cm&fs=1&to=govardhanreddy1527%40gmail.com)
 
-I build Java applications and web tools. For my final-year project, my team and I built [**AICRUITE**](https://github.com/govardhanreddy001/AICRUITE_VOICE_AGENT), an AI voice agent that interviews candidates using questions tailored to a job description.
+I build full-stack applications with Java, SQL, and React. I’m interested in how AI agents can help developers explore code, write tests, and track down bugs.
 
 I’m a Computer Science graduate open to entry-level software engineering roles and relocation.
 
