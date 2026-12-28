@@ -19,16 +19,37 @@ I’m a Computer Science graduate,open to entry-level roles and relocation.
 **Developer tools**  
 <img src="assets/tools.png" width="322" alt="Git, GitHub, IntelliJ IDEA, VS Code, Postman, Maven, npm">
 
-## Selected projects
+## Featured projects
 
-[**NoteDrop**](https://github.com/govardhanreddy001/NoteDrop) · [Try it](https://notedrop-six.vercel.app)  
-Share notes and files with a six-digit code. Choose who can edit, upload, or download.
-
-[**Small Shop Stock Management**](https://github.com/govardhanreddy001/SmallShopStockManagement) · [Read the Java code](https://github.com/govardhanreddy001/SmallShopStockManagement/blob/main/SmallShopStockManagement/src/main/java/InventoryService.java)  
-Track inventory and flag low stock in a Java console app that saves records locally.
-
-[**Java & AI Reference Hub**](https://github.com/govardhanreddy001/JFS-60-notes) · [Browse the guides](https://core-java-reference-hub.vercel.app)  
-Search my classroom notes, run code examples, and practice interview questions offline.
+<table>
+<tr>
+<td align="center" width="108"><a href="https://github.com/govardhanreddy001/NoteDrop"><img src="assets/drop.svg" width="78" alt="NoteDrop"></a></td>
+<td>
+<h3><a href="https://github.com/govardhanreddy001/NoteDrop">NoteDrop</a></h3>
+<p>Share files and notes across devices with a six-digit code. No account required.</p>
+<p><code>TypeScript</code> <code>Next.js</code> <code>Supabase</code></p>
+<p><a href="https://notedrop-six.vercel.app"><strong>Try NoteDrop →</strong></a> · <a href="https://github.com/govardhanreddy001/NoteDrop">Source code</a></p>
+</td>
+</tr>
+<tr>
+<td align="center" width="108"><a href="https://github.com/govardhanreddy001/SmallShopStockManagement"><img src="assets/inventory.svg" width="78" alt="Small Shop Stock Management"></a></td>
+<td>
+<h3><a href="https://github.com/govardhanreddy001/SmallShopStockManagement">Small Shop Stock Management</a></h3>
+<p>Track stock movements, catch duplicate product codes, and flag low inventory in a Java console app.</p>
+<p><code>Java</code> <code>Maven</code></p>
+<p><a href="https://github.com/govardhanreddy001/SmallShopStockManagement/blob/main/SmallShopStockManagement/src/main/java/InventoryService.java"><strong>Explore the inventory logic →</strong></a> · <a href="https://github.com/govardhanreddy001/SmallShopStockManagement">Source code</a></p>
+</td>
+</tr>
+<tr>
+<td align="center" width="108"><a href="https://github.com/govardhanreddy001/JFS-60-notes"><img src="assets/guides.svg" width="78" alt="Java &amp; AI Reference Hub"></a></td>
+<td>
+<h3><a href="https://github.com/govardhanreddy001/JFS-60-notes">Java &amp; AI Reference Hub</a></h3>
+<p>Search classroom notes, study code examples, and practice interview questions offline.</p>
+<p><code>Java</code> <code>MySQL</code> <code>Spring</code></p>
+<p><a href="https://core-java-reference-hub.vercel.app"><strong>Browse the guides →</strong></a> · <a href="https://github.com/govardhanreddy001/JFS-60-notes">Source code</a></p>
+</td>
+</tr>
+</table>
 
 ---
 
