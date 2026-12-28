@@ -1,46 +1,33 @@
-![Challa Govardhan Reddy | Java Full Stack Developer](assets/skyline.gif)
+# Challa Govardhan Reddy
 
-I’m Govardhan, a Computer Science graduate from Parul University. I build web apps with TypeScript and work with Java and SQL. When I’m learning something new, I turn my notes into examples other developers can run.
+**Java Full Stack Developer** · [LinkedIn](https://www.linkedin.com/in/govardhan-reddy-challa-a788b925b/) · [Email](mailto:govardhanreddy1527@gmail.com)
 
-**Open to entry-level software engineering roles and relocation.**  
-[LinkedIn](https://www.linkedin.com/in/govardhan-reddy-challa-a788b925b/) · [Email me](mailto:govardhanreddy1527@gmail.com) · [All repositories](https://github.com/govardhanreddy001?tab=repositories)
+I build tools for everyday problems, from sharing files between devices to tracking stock in a small shop. I also turn my Java and SQL notes into examples other developers can run.
+
+I’m a Computer Science graduate from Parul University, open to entry-level roles and relocation.
 
 ## Tech stack
 
-![Web – TypeScript, JavaScript, React, Next.js, HTML, CSS, Tailwind. Server – Java, Python, Node.js, Express, MySQL, PostgreSQL, Supabase. Tools – Git, GitHub, IntelliJ, VS Code, Postman, Maven, npm.](assets/tools.gif)
+**Web**  
+<img src="assets/web.png" width="228" alt="HTML, CSS, JavaScript, React, Bootstrap">
 
-## Featured projects
+**Backend & databases**  
+<img src="assets/backend.png" width="322" alt="Java, Python, Node.js, Express, MySQL, PostgreSQL, Supabase">
 
-### 01  /  NoteDrop
+**Developer tools**  
+<img src="assets/tools.png" width="322" alt="Git, GitHub, IntelliJ IDEA, VS Code, Postman, Maven, npm">
 
-[Source code](https://github.com/govardhanreddy001/NoteDrop)  ·  `TypeScript` `Next.js` `Supabase`
+## Selected projects
 
-I wanted to move notes and files between devices without signing in. NoteDrop lets you share a code, add more files later, and decide whether recipients can edit, upload, or download.
+[**NoteDrop**](https://github.com/govardhanreddy001/NoteDrop) · [Try it](https://notedrop-six.vercel.app)  
+Share notes and files with a six-digit code. Choose who can edit, upload, or download.
 
-[Try NoteDrop](https://notedrop-six.vercel.app) · [Explore the data model](https://github.com/govardhanreddy001/NoteDrop/blob/main/lib/model.ts) · [Read the browser tests](https://github.com/govardhanreddy001/NoteDrop/blob/main/tests/browser.mjs)
+[**Small Shop Stock Management**](https://github.com/govardhanreddy001/SmallShopStockManagement) · [Read the Java code](https://github.com/govardhanreddy001/SmallShopStockManagement/blob/main/SmallShopStockManagement/src/main/java/InventoryService.java)  
+Track inventory and flag low stock in a Java console app that saves records locally.
 
-### 02  /  Small Shop Stock Management
-
-[Source code](https://github.com/govardhanreddy001/SmallShopStockManagement)  ·  `Java 21` `Maven` `Collections`
-
-This console app tracks what comes in, what goes out, and what needs restocking. I used a `HashSet` to catch duplicate product codes and file storage so a shop can run it without a database.
-
-[Start with InventoryService.java](https://github.com/govardhanreddy001/SmallShopStockManagement/blob/main/SmallShopStockManagement/src/main/java/InventoryService.java) · [See how records are saved](https://github.com/govardhanreddy001/SmallShopStockManagement/blob/main/SmallShopStockManagement/src/main/java/FileManager.java)
-
-### 03  /  Java & AI Reference Hub
-
-[Source code](https://github.com/govardhanreddy001/JFS-60-notes)  ·  `Java` `MySQL` `Hibernate` `Spring`
-
-I turned my classroom notes into a searchable, offline-friendly study site. Pick a topic, walk through a code example, then test yourself with an interview question. The site remembers your progress locally.
-
-[Open the study hub](https://core-java-reference-hub.vercel.app) · [Browse the study materials](https://github.com/govardhanreddy001/JFS-60-notes/tree/main/data)
-
-## GitHub stats
-
-[![31 public repositories. Primary languages across 21 original repositories with a detected language – Java 6, JavaScript 6, HTML 6, TypeScript 1, CSS 1, Jupyter Notebook 1.](assets/languages.svg)](https://github.com/govardhanreddy001?tab=repositories)
-
-[Browse all repositories](https://github.com/govardhanreddy001?tab=repositories) · Snapshot from 28 December 2026
+[**Java & AI Reference Hub**](https://github.com/govardhanreddy001/JFS-60-notes) · [Browse the guides](https://core-java-reference-hub.vercel.app)  
+Search my classroom notes, run code examples, and practice interview questions offline.
 
 ---
 
-**Have a Java example that made a tricky concept click?** [Send it my way](mailto:govardhanreddy1527@gmail.com?subject=Java%20example). I’d love to see how you explain it.
+[**31 public repositories**](https://github.com/govardhanreddy001?tab=repositories) · Top languages by repository count · Java (6), JavaScript (6), HTML (6) · Dec 2026
