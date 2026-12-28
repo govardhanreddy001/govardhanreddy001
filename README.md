@@ -37,9 +37,9 @@ I turned my classroom notes into a searchable, offline-friendly study site. Pick
 
 ## GitHub stats
 
-[![28 December 2026 snapshot – 31 public repositories, 48 contributions in the past year and 35 in the past 30 days.](assets/activity.svg)](https://github.com/govardhanreddy001?tab=overview)
+[![31 public repositories. Primary languages across 21 original repositories with a detected language – Java 6, JavaScript 6, HTML 6, TypeScript 1, CSS 1, Jupyter Notebook 1.](assets/languages.svg)](https://github.com/govardhanreddy001?tab=repositories)
 
-[View live contributions](https://github.com/govardhanreddy001?tab=overview) · [Browse repositories](https://github.com/govardhanreddy001?tab=repositories)
+[Browse all repositories](https://github.com/govardhanreddy001?tab=repositories) · Snapshot from 28 December 2026
 
 ---
 
