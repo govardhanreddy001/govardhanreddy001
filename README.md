@@ -2,7 +2,7 @@
 
 # Challa Govardhan Reddy
 
-**Java Full Stack Developer** · [LinkedIn](https://www.linkedin.com/in/govardhan-reddy-challa-a788b925b/) · [Email](mailto:govardhanreddy1527@gmail.com)
+**Java Full Stack Developer** · [LinkedIn](https://www.linkedin.com/in/govardhan-reddy-challa-a788b925b/) · [Email via Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=govardhanreddy1527%40gmail.com) · [govardhanreddy1527@gmail.com](mailto:govardhanreddy1527@gmail.com)
 
 I build tools for everyday problems, from sharing files between devices to tracking stock in a small shop. I also turn my Java and SQL notes into examples other developers can run.
 
