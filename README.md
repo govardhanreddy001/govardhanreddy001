@@ -1,3 +1,5 @@
+<img width="100%" alt="Challa Govardhan Reddy — Java Full Stack Developer" src="assets/banner.svg">
+
 # Challa Govardhan Reddy
 
 **Java Full Stack Developer** · [LinkedIn](https://www.linkedin.com/in/govardhan-reddy-challa-a788b925b/) · [Email](mailto:govardhanreddy1527@gmail.com)
