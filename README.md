@@ -4,7 +4,7 @@
 
 **Java Full Stack Developer** · [LinkedIn](https://www.linkedin.com/in/govardhan-reddy-challa-a788b925b/) · [Email](https://mail.google.com/mail/?view=cm&fs=1&to=govardhanreddy1527%40gmail.com)
 
-I build full-stack applications with Java, SQL, and React. I use AI agents throughout development to trace bugs, write tests for edge cases, and review code before I ship.
+I build full-stack applications with Java, SQL, and React. I effectively use AI agents throughout development to trace bugs, write tests for edge cases, and review code before I ship.
 
 I’m a Computer Science graduate open to entry-level software engineering roles and relocation.
 
