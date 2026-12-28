@@ -5,6 +5,10 @@ I’m Govardhan, a Computer Science graduate from Parul University. I build web 
 **Open to entry-level software engineering roles and relocation.**  
 [LinkedIn](https://www.linkedin.com/in/govardhan-reddy-challa-a788b925b/) · [Email me](mailto:govardhanreddy1527@gmail.com) · [All repositories](https://github.com/govardhanreddy001?tab=repositories)
 
+## Tech stack
+
+![Web – TypeScript, JavaScript, React, Next.js, HTML, CSS, Tailwind. Server – Java, Python, Node.js, Express, MySQL, PostgreSQL, Supabase. Tools – Git, GitHub, IntelliJ, VS Code, Postman, Maven, npm.](assets/stack.svg)
+
 ## Three ways into my code
 
 ### 01  /  Share a file with six digits
@@ -30,6 +34,12 @@ This console app tracks what comes in, what goes out, and what needs restocking.
 I turned my classroom notes into a searchable, offline-friendly study site. Pick a topic, walk through a code example, then test yourself with an interview question. The site remembers your progress locally.
 
 [Open the study hub](https://core-java-reference-hub.vercel.app) · [Browse the study materials](https://github.com/govardhanreddy001/JFS-60-notes/tree/main/data)
+
+## GitHub stats
+
+[![28 December 2026 snapshot – 31 public repositories, 48 contributions in the past year and 35 in the past 30 days.](assets/activity.svg)](https://github.com/govardhanreddy001?tab=overview)
+
+[View live contributions](https://github.com/govardhanreddy001?tab=overview) · [Browse repositories](https://github.com/govardhanreddy001?tab=repositories)
 
 ---
 

@@ -13,10 +13,10 @@
 <text x="44" y="91" fill="#63e5c2" font-size="21">$ whoami</text>
 <text x="41" y="148" font-family="Segoe UI,Arial,sans-serif" font-size="49" font-weight="700" fill="#f5f8ff">Challa Govardhan Reddy</text>
 <text x="44" y="195" font-size="24" fill="#a5caff">Java Full Stack Developer</text>
-<path fill="#63e5c2" d="M420 175h12v24h-12z"/>
+<path fill="#63e5c2" d="M387 175h12v24h-12z"><animate attributeName="opacity" values="1;1;0;0;1" dur="1.6s" repeatCount="indefinite"/></path>
 </g>
 <g transform="translate(765 64)" fill="none" stroke-width="8">
-<path stroke="#81aec0" d="M38 40V28H28V16H38V6M70 40V28H60V16H70V0M102 40V28H92V16H102V6"/>
+<path stroke="#81aec0" d="M38 40V28H28V16H38V6M70 40V28H60V16H70V0M102 40V28H92V16H102V6"><animateTransform attributeName="transform" type="translate" values="0 2;0 -5;0 2" dur="3s" repeatCount="indefinite"/></path>
 <path stroke="#5cdbbc" d="M120 68H151V101H120"/>
 <path fill="#5cdbbc" stroke="#5cdbbc" d="M10 57H120V122H110V132H20V122H10Z"/>
 <path stroke="#b9ffdf" d="M6 57H124M15 68V112"/>
