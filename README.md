@@ -4,7 +4,7 @@
 
 I build tools for everyday problems, from sharing files between devices to tracking stock in a small shop. I also turn my Java and SQL notes into examples other developers can run.
 
-I’m a Computer Science graduate from Parul University, open to entry-level roles and relocation.
+I’m a Computer Science graduate,open to entry-level roles and relocation.
 
 ## Tech stack
 
