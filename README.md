@@ -23,6 +23,15 @@ I’m a Computer Science graduate open to entry-level software engineering roles
 
 <table>
 <tr>
+<td align="center" width="108"><a href="https://github.com/govardhanreddy001/JFS-60-notes"><img src="assets/guides.svg" width="78" alt="JFS 60 Notes · Java &amp; AI Study Hub"></a></td>
+<td>
+<h3><a href="https://github.com/govardhanreddy001/JFS-60-notes">JFS 60 Notes · Java &amp; AI Study Hub</a></h3>
+<p>I built this website for my classmates so they can search our class notes by topic, find code examples, and review lessons offline.</p>
+<p><code>Java</code> <code>MySQL</code> <code>Spring</code></p>
+<p><a href="https://jfs60notess.vercel.app/"><strong>Search the notes →</strong></a> · <a href="https://github.com/govardhanreddy001/JFS-60-notes">Source code</a></p>
+</td>
+</tr>
+<tr>
 <td align="center" width="108"><a href="https://github.com/govardhanreddy001/NoteDrop"><img src="assets/drop.svg" width="78" alt="NoteDrop"></a></td>
 <td>
 <h3><a href="https://github.com/govardhanreddy001/NoteDrop">NoteDrop</a></h3>
@@ -38,15 +47,6 @@ I’m a Computer Science graduate open to entry-level software engineering roles
 <p>Track stock movements, catch duplicate product codes, and flag low inventory in a Java console app.</p>
 <p><code>Java</code> <code>Maven</code></p>
 <p><a href="https://github.com/govardhanreddy001/SmallShopStockManagement/blob/main/SmallShopStockManagement/src/main/java/InventoryService.java"><strong>Explore the inventory logic →</strong></a> · <a href="https://github.com/govardhanreddy001/SmallShopStockManagement">Source code</a></p>
-</td>
-</tr>
-<tr>
-<td align="center" width="108"><a href="https://github.com/govardhanreddy001/JFS-60-notes"><img src="assets/guides.svg" width="78" alt="Java &amp; AI Reference Hub"></a></td>
-<td>
-<h3><a href="https://github.com/govardhanreddy001/JFS-60-notes">Java &amp; AI Reference Hub</a></h3>
-<p>Search classroom notes, study code examples, and practice interview questions offline.</p>
-<p><code>Java</code> <code>MySQL</code> <code>Spring</code></p>
-<p><a href="https://jfs60notess.vercel.app/"><strong>Browse the guides →</strong></a> · <a href="https://github.com/govardhanreddy001/JFS-60-notes">Source code</a></p>
 </td>
 </tr>
 </table>
