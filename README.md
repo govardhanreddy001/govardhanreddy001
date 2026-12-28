@@ -4,9 +4,9 @@
 
 **Java Full Stack Developer** · [LinkedIn](https://www.linkedin.com/in/govardhan-reddy-challa-a788b925b/) · [Email via Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=govardhanreddy1527%40gmail.com) · [govardhanreddy1527@gmail.com](mailto:govardhanreddy1527@gmail.com)
 
-I build tools for everyday problems, from sharing files between devices to tracking stock in a small shop. I also turn my Java and SQL notes into examples other developers can run.
+I build Java applications and web tools. For my final-year project, my team and I built [**AICRUITE**](https://github.com/govardhanreddy001/AICRUITE_VOICE_AGENT), an AI voice agent that interviews candidates using questions tailored to a job description.
 
-I’m a Computer Science graduate,open to entry-level roles and relocation.
+I’m a Computer Science graduate open to entry-level software engineering roles and relocation.
 
 ## Tech stack
 
@@ -22,6 +22,15 @@ I’m a Computer Science graduate,open to entry-level roles and relocation.
 ## Featured projects
 
 <table>
+<tr>
+<td align="center" width="108"><a href="https://github.com/govardhanreddy001/AICRUITE_VOICE_AGENT"><img src="assets/voice.svg" width="78" alt="AICRUITE"></a></td>
+<td>
+<h3><a href="https://github.com/govardhanreddy001/AICRUITE_VOICE_AGENT">AICRUITE · AI voice interview agent</a></h3>
+<p>Recruiters set the job requirements and share an interview link. Candidates answer questions aloud, and recruiters can review the transcript and AI-generated feedback.</p>
+<p><code>Next.js</code> <code>Vapi</code> <code>Supabase</code></p>
+<p><a href="https://github.com/govardhanreddy001/AICRUITE_VOICE_AGENT/blob/main/app/api/ai-model/route.jsx">Question generation</a> · <a href="https://github.com/govardhanreddy001/AICRUITE_VOICE_AGENT/blob/main/app/interview/%5Binterview_id%5D/start/page.jsx"><strong>Voice interview →</strong></a> · <a href="https://github.com/govardhanreddy001/AICRUITE_VOICE_AGENT/blob/main/app/api/ai-feedback/route.jsx">Feedback</a></p>
+</td>
+</tr>
 <tr>
 <td align="center" width="108"><a href="https://github.com/govardhanreddy001/NoteDrop"><img src="assets/drop.svg" width="78" alt="NoteDrop"></a></td>
 <td>
